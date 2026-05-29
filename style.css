@@ -1,0 +1,132 @@
+.container {
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    min-height: 100vh;
+}
+
+main {
+    width: 80%;
+    background: #f3f1f1dc; 
+    border-radius: 10px;
+    margin:1px auto; 
+    padding: 20px;
+}
+main h2{
+    text-align: center;
+}
+h2{
+    font-size: 26px;
+}
+h1{
+    font-size:32px;
+}
+body{
+    font-size: 16px;
+}
+footer{
+    font-size: 12px;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #C4170C;
+}
+
+header {
+    background-image: url("img/RQHrO.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(255, 0, 0);
+    padding: 60px 20px;
+}
+header h1{
+    text-align: center;
+    padding-bottom: 0px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    padding-bottom: 13px;
+    border-bottom: 10px solid transparent;
+    transition: 0.3s;
+}
+
+a:hover{
+    border-bottom: 2px solid black;
+}
+.tipo1{
+    display: block;
+    margin: 0 auto;
+    width: 80%;
+    height: 450px;
+    border-radius: 12px;
+}
+footer{
+    background-color: #c4170c;
+    border-radius: 7px;
+}
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+.footer-info p {
+    margin: 0.5rem 0;
+    color: var(--color-text-secondary);
+}
+.footer-logo img {
+    height: 50px;
+    width: 220px;
+    transition: all 0.3s ease;
+}
+.footer-logo img:hover {
+    transform: scale(1.1);
+}
+.card {
+    background: var(--mid);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card img {
+    width: 50%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.nome {
+    margin-bottom: 0.8rem;
+    line-height: 1.2;
+}
+
+.detalhes {
+    font-size: 0.93rem;
+    color: var(--gray);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.titulo {
+    display: inline-block;
+    background: rgba(201, 168, 76, 0.15);
+    color: var(--gold);
+    padding: 5px 14px;
+    border-radius: 4px;
+    border: 1px solid rgba(201, 168, 76, 0.3);
+}
